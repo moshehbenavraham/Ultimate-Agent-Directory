@@ -1,0 +1,23 @@
+name: Off Grid AI Pro
+url: https://getoffgridai.co/pro/
+description: Paid, closed-source add-on for Off Grid AI Desktop (macOS, Windows,
+  Linux) with agents that use your browser and computer through local models, asking
+  for approval before they act. Models run on-device; the companion browser extension
+  also chats with and summarizes pages using the desktop app.
+category: browser-automation
+type: platform
+tags:
+  - browser-automation
+  - computer-use
+  - desktop-agent
+  - local-llm
+  - privacy
+  - commercial
+platform:
+  - macOS
+  - Windows
+  - Linux
+pricing: paid
+added_date: '2026-11-29'
+last_verified: '2026-11-29'
+verified: false

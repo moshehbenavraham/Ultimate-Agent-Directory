@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-November_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -698,6 +698,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Mobile-Agent** | [GitHub](https://github.com/X-PLUG/MobileAgent) | Research family of GUI agents for operating mobile devices. Mobile-Agent uses multimodal perception and planning to automate Android and HarmonyOS tasks through visual understanding and device actions. ![Stars](https://img.shields.io/badge/stars-9200-yellow) |
 | **MultiOn Agent API** | [Link](https://api.multion.ai/) | Hosted web automation API for executing browser tasks from natural language commands. MultiOn exposes an autonomous browsing API and documentation for agents that browse websites, complete multi-step actions, extract data, and interact with web applications. |
 | **Notte** | [GitHub](https://github.com/nottelabs/notte) | Framework for building reliable browser-using AI agents and serverless web automation functions. Notte focuses on production browser workflows, hosted browser infrastructure, and AI-assisted web task execution. ![Stars](https://img.shields.io/badge/stars-2002-yellow) |
+| **Off Grid AI Pro** | [Link](https://getoffgridai.co/pro/) | Paid, closed-source add-on for Off Grid AI Desktop (macOS, Windows, Linux) with agents that use your browser and computer through local models, asking for approval before they act. Models run on-device; the companion browser extension also chats with and summarizes pages using the desktop app. |
 | **OmniParser** | [GitHub](https://github.com/microsoft/OmniParser) | Microsoft Research screen-parsing tool for GUI agents. OmniParser converts screenshots into structured UI elements that vision-language agents can use for computer control and interface automation. ![Stars](https://img.shields.io/badge/stars-25389-yellow) |
 | **OpenAI Operator** | [Link](https://openai.com/index/introducing-operator/) | OpenAI browser-using agent powered by a Computer-Using Agent model. The original Operator research preview has since been integrated into ChatGPT agent mode, where it can inspect and interact with web interfaces. |
 | **OSWorld** | [GitHub](https://github.com/xlang-ai/OSWorld) | Benchmark for evaluating multimodal agents on open-ended computer tasks in real operating-system environments. OSWorld includes task suites and tooling for browser, file, coding, and desktop automation evaluation. ![Stars](https://img.shields.io/badge/stars-3143-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-11-29
 
 ---
 

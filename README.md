@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-November_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -515,6 +515,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Instantly.ai** | [Link](https://instantly.ai/) | AI-powered email outreach platform that automates sales prospecting with unlimited email account connections, AI personalization, and campaign analytics. Focuses on scaling cold email outreach with deliverability optimization. |
 | **Jasper** | [Link](https://www.jasper.ai/) | Enterprise AI marketing platform that creates brand-aligned content across channels. Features specialized marketing agents for content creation, campaign development, and brand voice consistency. |
 | **JetBrains MCP Server** | [Link](https://plugins.jetbrains.com/plugin/26071-mcp-server) | JetBrains MCP server plugin for exposing IDE context, project structure, files, and development actions from JetBrains IDEs to MCP-compatible AI assistants and coding agents. |
+| **Kite** | [Link](https://kite.new/) | Design tool that AI agents and a team share. Claude, ChatGPT, Cursor or Codex connect through Kite's hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file the team edits live. Frames can be copied to Figma or as HTML, React or Tailwind. Available in the browser and as Mac and Windows apps. |
 | **Kompas AI** | [Link](https://kompas.ai/) | Intelligent data analyst tool that interprets, analyzes, and visualizes complex data with strong encryption and security. Provides user-friendly data processing with automated insights generation and secure data handling. |
 | **Kong AI Gateway** | [Link](https://developer.konghq.com/ai-gateway/) | AI gateway capability in Kong's API platform for routing AI requests through a provider-agnostic API. Kong AI Gateway centralizes credentials, request routing, prompt and response controls, semantic caching, token-aware policies, and enterprise governance for AI API traffic. |
 | **KushoAI** | [Link](https://kusho.ai/) | AI-powered API testing platform that generates and runs comprehensive test suites automatically. Integrates with CI/CD pipelines to provide continuous testing and crash-free releases with AI-analyzed results. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-11-30
 
 ---
 

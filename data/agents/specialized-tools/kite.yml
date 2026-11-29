@@ -1,0 +1,19 @@
+name: Kite
+url: https://kite.new
+description: Design tool that AI agents and a team share. Claude, ChatGPT, Cursor or
+  Codex connect through Kite's hosted MCP server and draw real, editable layers (frames,
+  text, components, auto layout) in the same file the team edits live. Frames can be
+  copied to Figma or as HTML, React or Tailwind. Available in the browser and as Mac
+  and Windows apps.
+github_repo: kitedotnew/kite-agent-plugins
+category: specialized-tools
+type: tool
+tags:
+  - mcp
+  - ui
+  - figma
+  - frontend
+  - react
+pricing: freemium
+added_date: '2026-11-30'
+verified: false

@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -568,6 +568,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Relevance AI** | [Link](https://relevanceai.com/) | Low-code platform for building AI sales agents and teams that automate lead generation, research, and follow-up processes. Features specialized sales prospecting agents with CRM integration and customizable workflow automation. |
 | **Retell AI** | [Link](https://www.retellai.com/) | Voice AI platform for building low-latency phone agents for sales, support, scheduling, and service workflows. Retell provides turn-taking, interruption handling, telephony integrations, testing, analytics, and APIs for production inbound and outbound call automation. |
 | **Salescloser AI** | [Link](https://salescloser.ai/) | Autonomous AI agent focused on sales automation, designed to handle sales tasks and customer interactions to close deals. |
+| **Scalekit** | [Link](https://www.scalekit.com/) | Tool-calling layer for AI agents that connects them to 1,100+ apps through one MCP endpoint or the Python and Node.js SDKs. Each tool call runs with the end user's own connected account, with tokens kept in a vault, and each agent only sees the tools it is given. |
 | **Sentry MCP** | [GitHub](https://github.com/getsentry/sentry-mcp) | MCP server for connecting AI agents to Sentry projects, issues, stack traces, releases, and performance data. Sentry MCP lets agents inspect production errors and assist with debugging workflows. ![Stars](https://img.shields.io/badge/stars-852-yellow) |
 | **Sesame CSM** | [GitHub](https://github.com/SesameAILabs/csm) | Open-source Conversational Speech Model from Sesame for generating natural conversational speech from text and audio inputs. The model underpins Sesame's voice companion demos and provides a research-grade speech generation component for voice agent experiments. ![Stars](https://img.shields.io/badge/stars-14730-yellow) |
 | **Sierra** | [Link](https://sierra.ai/) | Specialized platform for building customer service AI agents that deliver empathetic, personalized conversations. Enables agents to take action through CRM integration and order management systems while maintaining brand tone and voice consistency. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-01
 
 ---
 

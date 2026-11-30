@@ -1,0 +1,16 @@
+name: Scalekit
+url: https://www.scalekit.com
+description: Tool-calling layer for AI agents that connects them to 1,100+ apps through one MCP endpoint or the Python and Node.js SDKs. Each tool call runs with the end user's own connected account, with tokens kept in a vault, and each agent only sees the tools it is given.
+documentation_url: https://docs.scalekit.com/agentkit/
+category: specialized-tools
+type: platform
+tags:
+  - tool-calling
+  - integrations
+  - mcp
+  - sdk
+  - api
+pricing: freemium
+added_date: '2026-12-01'
+last_verified: '2026-12-01'
+verified: false

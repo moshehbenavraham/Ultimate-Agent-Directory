@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-November_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -495,6 +495,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Figma MCP Server** | [Link](https://developers.figma.com/docs/figma-mcp-server/) | Official Figma MCP server that exposes design context to AI coding agents and allows agents to read design information or write native Figma content back to the canvas. ![Stars](https://img.shields.io/badge/stars-1991-yellow) |
 | **FutureHouse** | [Link](https://www.futurehouse.org/) | Non-profit research lab building AI agents to automate and scale scientific research, with a primary focus on accelerating discovery in biology and other complex sciences. |
 | **Galileo** | [Link](https://galileo.ai/) | Enterprise LLM evaluation and observability platform for testing, monitoring, and improving AI applications. Galileo focuses on RAG quality, data quality, hallucination detection, and production evaluation workflows. |
+| **Genaya** | [Link](https://www.genaya.com/) | One app and one AI that run a service business (field services, clinics, agencies, construction). An AI receptionist answers calls, texts and chats, and the same app covers scheduling, CRM, estimates and invoices, payments, email and SMS campaigns and online booking, with an MCP connector for ChatGPT and Claude and a public API. Web, iOS and Android; paid plans with a 14-day free trial. |
 | **GenoMAS** | [GitHub](https://github.com/Liu-Hy/GenoMAS) | Multi-agent framework designed to automate scientific workflows, such as gene expression analysis. ![Stars](https://img.shields.io/badge/stars-134-yellow) |
 | **GenoTEX** | [GitHub](https://github.com/Liu-Hy/GenoTEX) | Benchmark for evaluating LLM agents in the domain of gene expression data analysis. ![Stars](https://img.shields.io/badge/stars-65-yellow) |
 | **GitHub MCP Server** | [GitHub](https://github.com/github/github-mcp-server) | GitHub's official MCP server for repositories, issues, pull requests, code search, Actions, and related GitHub API operations. It enables MCP-compatible agents to inspect and operate on GitHub resources. ![Stars](https://img.shields.io/badge/stars-32935-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-11-29
 
 ---
 

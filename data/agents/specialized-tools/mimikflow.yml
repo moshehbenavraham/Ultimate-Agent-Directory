@@ -1,0 +1,19 @@
+name: MimikFlow
+url: https://mimikflow.com/
+description: AI SDR for B2B outbound. Finds leads with dated buying signals (fundraising,
+  hiring, new role), people engaging with your or competitors' posts and profile visitors,
+  follows up on LinkedIn, email and WhatsApp, finds phone numbers for a call list the
+  user works, and an AI setter answers replies and books meetings. Also exposes a remote
+  MCP server (OAuth) so AI assistants can review leads, approve replies and see booked
+  meetings.
+github_repo: null
+documentation_url: https://mimikflow.com/features/mcp
+category: specialized-tools
+type: tool
+tags:
+  - sales
+  - lead-generation
+  - mcp
+pricing: paid
+added_date: '2026-12-04'
+verified: false

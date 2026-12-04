@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -536,6 +536,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **mcp.so** | [Link](https://mcp.so/) | Searchable community directory of MCP servers and clients. mcp.so lists available servers with categories, links, and metadata for discovering MCP tools across the ecosystem. |
 | **mem0** | [Link](https://mem0.ai/) | Universal self-improving memory layer for AI agents and LLM applications, enabling personalized AI interactions with just three lines of code. Features long-term, short-term, semantic, and episodic memory types, integrates with OpenAI, LangGraph, CrewAI, and selected as exclusive memory provider for AWS Agent SDK. Achieves 26% improvement in LLM-as-a-Judge metrics with 91% lower p95 latency and 90% token cost savings. |
 | **Milvus** | [GitHub](https://github.com/milvus-io/milvus) | Open-source, cloud-native vector database for scalable approximate nearest-neighbor search over high-dimensional data. Milvus supports large-scale vector indexing, distributed deployments, multimodal search, and managed Zilliz Cloud deployments for RAG and AI search workloads. ![Stars](https://img.shields.io/badge/stars-46112-yellow) |
+| **MimikFlow** | [Link](https://mimikflow.com/) | AI SDR for B2B outbound. Finds leads with dated buying signals (fundraising, hiring, new role), people engaging with your or competitors' posts and profile visitors, follows up on LinkedIn, email and WhatsApp, finds phone numbers for a call list the user works, and an AI setter answers replies and books meetings. Also exposes a remote MCP server (OAuth) so AI assistants can review leads, approve replies and see booked meetings. |
 | **MixedVoices** | [Link](https://pypi.org/project/mixedvoices/) | Open-source analytics and evaluation platform for voice AI agents, functioning as Mixpanel for conversational AI with auto-generation of interactive call flow visualizations. Enables developers to analyze, visualize, evaluate, and optimize conversational AI performance by understanding common user paths, behaviors, and agent interaction patterns for continuous improvement. |
 | **Modal** | [Link](https://modal.com/) | Serverless cloud platform for running AI workloads, agents, sandboxes, batch jobs, and model inference from Python. Modal is commonly used to host code execution, tool execution, and GPU-backed agent infrastructure. |
 | **Model Context Protocol** | [Link](https://modelcontextprotocol.io/docs/getting-started/intro) | Open protocol for connecting AI applications and agents to external tools, data sources, and prompts. MCP defines a client-server architecture that lets models discover and call capabilities exposed by compatible servers. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-04
 
 ---
 

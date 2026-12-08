@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -504,6 +504,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Graphiti** | [GitHub](https://github.com/getzep/graphiti) | Open-source framework from Zep for building real-time temporal knowledge graphs for AI agents. Graphiti extracts entities, relationships, facts, and time-aware memory from conversations and external data. ![Stars](https://img.shields.io/badge/stars-30876-yellow) |
 | **Harvey AI** | [Link](https://www.harvey.ai/) | Leading AI platform for legal work, providing generative AI agents trained on legal data to assist law firms and in-house teams with tasks like document review, contract analysis, due diligence, and legal research. |
 | **Helicone** | [Link](https://www.helicone.ai/) | Open-source observability platform for AI agents offering one-line integration for logging, monitoring, and debugging LLM applications. Features request logging, cost tracking, latency monitoring, caching, rate limiting, and prompt versioning with support for all major LLM providers. |
+| **helping.io** | [Link](https://helping.io/) | Hosted AI gateway with an Open Responses API for Anthropic, Google and OpenAI models. Manages each conversation for you, so an agent sends only the new turn, and remembers each end user under an id the app chooses, with routes to list and forget what is remembered. |
 | **HockeyStack** | [Link](https://hockeystack.com/) | GTM Intelligence platform with AI agents (Odin and Nova) that analyze buyer journeys, connect to GTM tech stack, provide account and lead scoring, touchpoint analysis, and actionable recommendations without coding. |
 | **HoneyHive** | [Link](https://www.honeyhive.ai/) | AI evaluation and observability platform for production LLM apps. HoneyHive records traces, manages evaluation datasets, supports human annotation, and runs regression tests for prompt and agent changes. |
 | **Hume EVI** | [Link](https://www.hume.ai/empathic-voice-interface) | Hume's Empathic Voice Interface for building voice AI that can understand and respond to vocal emotion in real time. EVI combines speech recognition, emotion understanding, language modeling, and voice output for emotionally responsive conversational agents. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-08
 
 ---
 

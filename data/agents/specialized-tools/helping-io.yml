@@ -1,0 +1,15 @@
+name: helping.io
+url: https://helping.io
+description: Hosted AI gateway with an Open Responses API for Anthropic, Google and OpenAI models. Manages each conversation for you, so an agent sends only the new turn, and remembers each end user under an id the app chooses, with routes to list and forget what is remembered.
+category: specialized-tools
+type: tool
+tags:
+  - gateway
+  - api
+  - memory
+  - hosted
+documentation_url: https://docs.helping.io/
+pricing: paid
+added_date: '2026-12-08'
+last_verified: '2026-12-08'
+verified: false

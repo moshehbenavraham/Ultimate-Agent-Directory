@@ -1,0 +1,15 @@
+name: Vidmoat MCP
+url: https://developer.vidmoat.com/developer
+description: Hosted remote MCP server for the Vidmoat AI video editor that lets Claude, ChatGPT and Cursor import footage, edit a real multi-track timeline, preview frames and render videos, while a person can open the same project and keep editing. Endpoint https://api.vidmoat.com/api/mcp (Streamable HTTP, OAuth). Test API keys are free on every plan; live MCP and API access need the Studio plan ($49/month) or above.
+documentation_url: https://developer.vidmoat.com/developer
+category: specialized-tools
+type: platform
+tags:
+  - mcp
+  - video-editing
+  - ai-video-editor
+  - api
+pricing: freemium
+added_date: '2026-12-09'
+last_verified: '2026-12-09'
+verified: false

@@ -1,0 +1,21 @@
+name: Creditable Research
+url: https://github.com/FlicLabs/creditable-mcp
+description: >
+  Founders can search investor pitch routes, deck requirements and startup
+  credit programs with four local MCP tools. Results include links for checking
+  terms against the original sources.
+category: specialized-tools
+type: tool
+github_repo: FlicLabs/creditable-mcp
+tags:
+  - mcp
+  - finance
+  - local-first
+  - research
+license: MIT
+platform:
+  - JavaScript
+pricing: free
+added_date: '2026-12-13'
+last_verified: '2026-12-13'
+verified: true

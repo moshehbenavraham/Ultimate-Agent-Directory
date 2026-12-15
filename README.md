@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -503,6 +503,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Grafana Assistant** | [Link](https://grafana.com/products/cloud/ai-tools-for-observability/) | AI-powered observability agent within Grafana Cloud that assists with investigations, incident response, and system monitoring. Uses LLMs to analyze metrics, logs, and traces, providing intelligent insights and automated root cause analysis for complex distributed systems. |
 | **Graphiti** | [GitHub](https://github.com/getzep/graphiti) | Open-source framework from Zep for building real-time temporal knowledge graphs for AI agents. Graphiti extracts entities, relationships, facts, and time-aware memory from conversations and external data. ![Stars](https://img.shields.io/badge/stars-30876-yellow) |
 | **Harvey AI** | [Link](https://www.harvey.ai/) | Leading AI platform for legal work, providing generative AI agents trained on legal data to assist law firms and in-house teams with tasks like document review, contract analysis, due diligence, and legal research. |
+| **Health Vietnam** | [GitHub](https://github.com/healthvietnam/healthvietnam.com) | Open multilingual health reference directory (8 live site editions and 7 gateway locales, CC BY 4.0) paired with 5 installable SKILL.md clinical and nutrition agent skills, a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only medical search and knowledge-graph tools plus 37 stateless calculators, and 41 free web clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab units) for informational use. |
 | **Helicone** | [Link](https://www.helicone.ai/) | Open-source observability platform for AI agents offering one-line integration for logging, monitoring, and debugging LLM applications. Features request logging, cost tracking, latency monitoring, caching, rate limiting, and prompt versioning with support for all major LLM providers. |
 | **HockeyStack** | [Link](https://hockeystack.com/) | GTM Intelligence platform with AI agents (Odin and Nova) that analyze buyer journeys, connect to GTM tech stack, provide account and lead scoring, touchpoint analysis, and actionable recommendations without coding. |
 | **HoneyHive** | [Link](https://www.honeyhive.ai/) | AI evaluation and observability platform for production LLM apps. HoneyHive records traces, manages evaluation datasets, supports human annotation, and runs regression tests for prompt and agent changes. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-15
 
 ---
 

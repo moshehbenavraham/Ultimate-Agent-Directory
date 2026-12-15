@@ -1,0 +1,20 @@
+name: Health Vietnam
+url: https://github.com/healthvietnam/healthvietnam.com
+description: Open multilingual health reference directory (8 live site editions and 7 gateway locales, CC BY 4.0) paired with 5 installable SKILL.md clinical and nutrition agent skills, a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only medical search and knowledge-graph tools plus 37 stateless calculators, and 41 free web clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab units) for informational use.
+category: specialized-tools
+type: tool
+tags:
+  - healthcare
+  - mcp
+  - agent-skills
+  - api
+  - knowledge-graph
+  - open-source
+github_repo: healthvietnam/healthvietnam.com
+documentation_url: https://healthvietnam.com/en/ai-agent
+demo_url: https://healthvietnam.com/en/tools
+license: CC-BY-4.0
+pricing: free
+added_date: '2026-12-15'
+last_verified: '2026-12-15'
+verified: true

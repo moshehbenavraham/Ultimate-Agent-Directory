@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -696,6 +696,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Magnitude** | [GitHub](https://github.com/magnitudedev/browser-agent) | Open-source vision-first browser agent and test runner. Magnitude uses pixel-level browser interaction for natural-language browser automation and evaluation workflows. ![Stars](https://img.shields.io/badge/stars-4128-yellow) |
 | **Midscene.js** | [GitHub](https://github.com/web-infra-dev/midscene) | Vision-driven UI automation framework for web and mobile interfaces. Midscene.js lets developers write natural-language or TypeScript/YAML automation that interacts with UI through visual understanding. ![Stars](https://img.shields.io/badge/stars-14898-yellow) |
 | **Mobile-Agent** | [GitHub](https://github.com/X-PLUG/MobileAgent) | Research family of GUI agents for operating mobile devices. Mobile-Agent uses multimodal perception and planning to automate Android and HarmonyOS tasks through visual understanding and device actions. ![Stars](https://img.shields.io/badge/stars-9200-yellow) |
+| **Moltskin Browser** | [GitHub](https://github.com/yushui2022/Moltskin-Browser) | A local Chromium browser for testing multi-user flows. Agents can use its MCP server to work with separate signed-in profiles, each with its own cookies, storage and configurable browser fingerprint. |
 | **MultiOn Agent API** | [Link](https://api.multion.ai/) | Hosted web automation API for executing browser tasks from natural language commands. MultiOn exposes an autonomous browsing API and documentation for agents that browse websites, complete multi-step actions, extract data, and interact with web applications. |
 | **Notte** | [GitHub](https://github.com/nottelabs/notte) | Framework for building reliable browser-using AI agents and serverless web automation functions. Notte focuses on production browser workflows, hosted browser infrastructure, and AI-assisted web task execution. ![Stars](https://img.shields.io/badge/stars-2002-yellow) |
 | **OmniParser** | [GitHub](https://github.com/microsoft/OmniParser) | Microsoft Research screen-parsing tool for GUI agents. OmniParser converts screenshots into structured UI elements that vision-language agents can use for computer control and interface automation. ![Stars](https://img.shields.io/badge/stars-25389-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-16
 
 ---
 

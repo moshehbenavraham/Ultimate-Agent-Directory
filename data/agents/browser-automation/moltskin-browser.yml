@@ -1,0 +1,24 @@
+name: Moltskin Browser
+url: https://github.com/yushui2022/Moltskin-Browser
+description: A local Chromium browser for testing multi-user flows. Agents can use its
+  MCP server to work with separate signed-in profiles, each with its own cookies,
+  storage and configurable browser fingerprint.
+category: browser-automation
+type: tool
+tags:
+  - browser-automation
+  - mcp
+  - playwright
+  - testing
+github_repo: yushui2022/Moltskin-Browser
+documentation_url: https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md
+pricing: free
+platform:
+  - Python
+  - Windows
+  - macOS
+  - Linux
+license: MIT
+added_date: '2026-12-15'
+featured: false
+verified: false

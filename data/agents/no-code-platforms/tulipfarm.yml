@@ -1,0 +1,22 @@
+name: TulipFarm
+url: https://tulipfarm.ai
+description: Open-source, self-hostable workspace where AI agents run business operations
+  from chat, working from shared data tables, files, and knowledge. TulipFarm adds
+  durable workflows on Temporal, integrations with Slack, Google Workspace, GitHub,
+  and MCP servers, and server-enforced approval steps for agent actions.
+github_repo: TulipFarm/tulipfarm
+documentation_url: https://tulipfarm.ai/docs/
+category: no-code-platforms
+type: platform
+tags:
+  - no-code
+  - open-source
+  - self-hosted
+  - workflow
+  - integration
+  - mcp
+platform:
+  - TypeScript
+license: AGPL-3.0-only
+pricing: freemium
+verified: false

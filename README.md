@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -216,6 +216,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Tines** | [Link](https://www.tines.com/) | No-code automation platform used heavily by security and operations teams. Tines provides a visual story builder, AI-assisted workflow creation, case handling, and integrations for incident response and business automation. |
 | **Torq** | [Link](https://torq.io/) | Security hyperautomation platform for building and operating SOC workflows and AI-assisted security agents. Torq combines no-code automation, case management, alert enrichment, response workflows, and enterprise governance. |
 | **Tray.ai** | [Link](https://tray.ai/) | Enterprise low-code integration and automation platform with visual workflow building, AI-assisted scenario generation, and agentic automation for connecting business systems and orchestrating multi-step processes. |
+| **TulipFarm** | [Link](https://tulipfarm.ai/) | Open-source, self-hostable workspace where AI agents run business operations from chat, working from shared data tables, files, and knowledge. TulipFarm adds durable workflows on Temporal, integrations with Slack, Google Workspace, GitHub, and MCP servers, and server-enforced approval steps for agent actions. |
 | **Typeform AI** | [Link](https://www.typeform.com/) | AI-assisted form and survey builder in Typeform for generating forms, improving questions, translating content, applying brand styling, and analyzing response data from conversational forms. |
 | **Vellum AI** | [Link](https://vellum.ai/) | A collaborative enterprise platform for building, testing, and deploying AI agents with a unified visual builder and SDK. Vellum provides built-in evaluation sets, version control, full observability with tracing and logging, RBAC governance, audit trails, and flexible cloud or on-premises deployment for cross-functional teams building production-ready agent workflows. |
 | **Voiceflow** | [Link](https://voiceflow.com/) | A comprehensive platform for building, managing, and deploying AI agents to automate customer experiences, specializing in voice assistants and chatbots. Voiceflow offers drag-and-drop workflow building, multi-LLM support, and integrations with popular platforms like Zapier, Make, and various messaging channels. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-15
 
 ---
 

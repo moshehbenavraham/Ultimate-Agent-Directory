@@ -1,0 +1,25 @@
+name: Agnost AI
+url: https://agnost.ai
+description: Evals platform for AI agents in production, including chat agents, voice
+  agents, copilots and MCP servers. Reads production conversations and OpenTelemetry
+  traces, checks every conversation against plain-English patterns with an LLM judge,
+  turns failures into eval datasets, and runs experiments as a GitHub Actions check
+  on pull requests.
+github_repo: null
+documentation_url: https://docs.agnost.ai
+pricing: freemium
+platform:
+  - Python
+  - TypeScript
+  - Go
+category: specialized-tools
+added_date: '2026-12-15'
+verified: false
+type: platform
+tags:
+  - evaluation
+  - observability
+  - monitoring
+  - opentelemetry
+  - voice-agents
+  - mcp

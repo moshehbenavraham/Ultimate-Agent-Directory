@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -463,6 +463,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Athina AI** | [Link](https://www.athina.ai/) | LLM monitoring and evaluation platform for production AI applications. Athina provides real-time monitoring, batch evaluations, hallucination checks, PII checks, dataset evaluation, and RAG pipeline quality workflows. |
 | **Atla Insights SDK** | [GitHub](https://github.com/atla-ai/atla-insights-sdk) | Python SDK for Atla Insights, a platform for monitoring and improving AI agents. It helps developers instrument agent workflows, capture evaluation data, and feed results into Atla's agent monitoring stack. ![Stars](https://img.shields.io/badge/stars-6-yellow) |
 | **Atlassian Rovo MCP Server** | [GitHub](https://github.com/atlassian/atlassian-mcp-server) | Atlassian's Rovo MCP server for connecting agents to Jira, Confluence, Compass, and Atlassian work data. It supports search, summarization, issue creation, page updates, and remote MCP access with enterprise controls. ![Stars](https://img.shields.io/badge/stars-1037-yellow) |
+| **AutoCat** | [Link](https://autocatsol.com/) | Browser toolkit for Solana token research, with 176 tool pages covering a token scan that prints pool depth and the slippage a trade size would pay, a rug-check risk score, whale, holder and sniper wallet views, new-pool scans and LP burn/lock status. It also ships a $10,000 virtual USDC paper trading arena and a Telegram bot exposing 30 commands. Every page reads public chain data; there is no wallet connection and no order execution, and the site states that nothing is uploaded. |
 | **Aymara AI** | [Link](https://www.aymara.ai/) | Automated evaluation and governance platform for generative AI systems. Aymara generates policy-grounded safety, accuracy, fairness, and compliance evaluations, scores model or application responses, and helps teams monitor and improve deployed AI behavior. |
 | **Bespoke Curator** | [GitHub](https://github.com/bespokelabsai/curator) | Open-source Python library for synthetic data curation, post-training data generation, and structured data extraction. Bespoke Curator helps teams build scalable LLM-powered data pipelines with async execution, caching, fault recovery, interactive viewing, and dataset curation recipes. ![Stars](https://img.shields.io/badge/stars-1729-yellow) |
 | **Bifrost** | [GitHub](https://github.com/maximhq/bifrost) | Open-source Go AI gateway providing an OpenAI-compatible API for multi-provider routing, fallbacks, MCP, virtual-key governance, and request observability. ![Stars](https://img.shields.io/badge/stars-8116-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-16
 
 ---
 

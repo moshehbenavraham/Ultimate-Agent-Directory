@@ -1,0 +1,12 @@
+name: Improvado MCP
+url: https://github.com/tekliner/improvado-mcp
+description: Hosted MCP server for querying advertising, web analytics, and CRM data connected to an Improvado workspace. Use it to compare campaign spend and conversions across channels. An Improvado account and OAuth sign-in are required.
+documentation_url: https://improvado.io/docs-section-topic/improvado-mcp
+category: specialized-tools
+type: tool
+tags:
+  - analytics
+  - authentication
+  - marketing
+  - mcp
+verified: false

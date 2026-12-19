@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -135,7 +135,6 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Swiftide** | [GitHub](https://github.com/bosun-ai/swiftide) | Rust framework for fast streaming indexing, querying, RAG, and agentic LLM applications. Swiftide uses async Rust patterns for high-performance LLM pipelines and agent workflows. ![Stars](https://img.shields.io/badge/stars-781-yellow) |
 | **Tabby** | [GitHub](https://github.com/TabbyML/tabby) | Open-source, self-hosted AI coding assistant similar to GitHub Copilot with self-contained setup and OpenAPI integration. Provides code completion, RAG-based code chat, and IDE integration for building private coding assistants with full data control. ![Stars](https://img.shields.io/badge/stars-33882-yellow) |
 | **TextGrad** | [GitHub](https://github.com/zou-group/textgrad) | Research framework for optimizing LLM systems using textual feedback as gradients. TextGrad applies natural-language critique to improve prompts, model pipelines, and agent behaviors through iterative optimization. ![Stars](https://img.shields.io/badge/stars-3726-yellow) |
-| **traxy** | [Link](https://traxy.ai/) | AI GTM engine for B2B teams that finds ICP leads, enriches contacts, and drafts LinkedIn and email outbound campaigns via web app or remote OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`). |
 | **tRPC Agent Python** | [GitHub](https://github.com/trpc-group/trpc-agent-python) | Python framework from the tRPC group for agent building, orchestration, tool integration, session and long-term memory, service deployment, and observability. It provides a foundation for reliable and extensible agent applications. ![Stars](https://img.shields.io/badge/stars-144-yellow) |
 | **Upsonic** | [GitHub](https://github.com/upsonic/upsonic) | Reliable agent framework featuring Model Context Protocol (MCP) support and verification layers for robust execution. Emphasizes reliability and correctness in agent operations with built-in verification mechanisms and error handling. ![Stars](https://img.shields.io/badge/stars-7953-yellow) |
 | **VoltAgent** | [GitHub](https://github.com/VoltAgent/voltagent) | Open-source TypeScript AI agent framework and engineering platform for building agent applications. VoltAgent includes primitives for agents, workflows, memory, tool use, MCP integration, and an optional cloud console. ![Stars](https://img.shields.io/badge/stars-10618-yellow) |
@@ -585,6 +584,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **ThinkChain** | [Link](https://thinkchain.ai/) | Provides advanced AI agents for data analysis including Discover agents for research, Chain of Thought agents for complex problem-solving, and Analyst agents for real-time financial analysis. Features comprehensive workflow automation from data gathering to insight generation. |
 | **ToolBench** | [GitHub](https://github.com/OpenBMB/ToolBench) | Comprehensive benchmark for evaluating LLM agents on tool usage and API interaction capabilities. Features 16,000+ real-world APIs, standardized evaluation metrics, and test scenarios covering tool selection, parameter filling, and multi-step tool orchestration. ![Stars](https://img.shields.io/badge/stars-5740-yellow) |
 | **Toolhouse** | [Link](https://toolhouse.ai/) | Cloud tool-calling infrastructure for AI agents and LLM apps. Toolhouse provides hosted tools for search, memory, email, browser actions, and code execution through SDKs and integrations with agent frameworks. |
+| **traxy** | [Link](https://traxy.ai/) | AI GTM engine for B2B teams that finds ICP leads, enriches contacts, and drafts LinkedIn and email outbound campaigns via web app or remote OAuth MCP server (https://api.traxy.ai/api/v1/mcp). |
 | **Trieve** | [GitHub](https://github.com/devflowinc/trieve) | Open-source platform for search, recommendations, RAG, and analytics delivered through APIs. Trieve combines vector search, keyword search, ranking, chunk management, and hosted infrastructure for teams adding retrieval to AI products. ![Stars](https://img.shields.io/badge/stars-2717-yellow) |
 | **Trigger.dev** | [Link](https://trigger.dev/) | Open-source platform for building and running long-running workflows, background jobs, and AI agents in TypeScript and Python. Trigger.dev provides durable execution, retries, queues, observability, and hosted deployment for agentic workloads. ![Stars](https://img.shields.io/badge/stars-16283-yellow) |
 | **TrueFoundry AI Gateway** | [Link](https://www.truefoundry.com/docs/ai-gateway/intro-to-llm-gateway) | Enterprise AI gateway from TrueFoundry that provides a proxy layer between applications, LLM providers, MCP servers, and agents. It offers unified access, observability, governance, access control, routing policies, budget controls, and deployment integration for organization-wide AI usage. |
@@ -980,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-19
 
 ---
 

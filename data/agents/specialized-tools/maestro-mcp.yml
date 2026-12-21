@@ -1,0 +1,19 @@
+name: Maestro MCP
+url: https://github.com/AceDataCloud/MaestroMCP
+description: >-
+  MCP server for agents that create videos with narration and captions, revise
+  an existing production, or retrieve its status and result by task ID. The
+  server connects to the hosted Ace Data Cloud Maestro API, which bills by
+  usage.
+category: specialized-tools
+type: tool
+tags:
+  - automation
+  - mcp
+  - workflow
+github_repo: AceDataCloud/MaestroMCP
+documentation_url: https://docs.acedata.cloud/en/mcp/maestro
+license: MIT
+pricing: paid
+featured: false
+verified: false

@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -597,6 +597,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Weaviate** | [GitHub](https://github.com/weaviate/weaviate) | Open-source, cloud-native vector database for storing objects and vectors together. Weaviate supports vector search, hybrid keyword and vector retrieval, structured filtering, RAG, reranking, and managed Weaviate Cloud deployments. ![Stars](https://img.shields.io/badge/stars-16810-yellow) |
 | **Weights & Biases Weave** | [Link](https://wandb.ai/site/weave/) | W&B's LLM observability and evaluation toolkit for tracing AI application calls, capturing inputs and outputs, managing evaluation datasets, and comparing model or prompt behavior inside the broader Weights & Biases platform. |
 | **Workforce Wave** | [Link](https://www.workforcewave.com/) | AI voice receptionist platform for small and mid-sized businesses, providing 24/7 inbound call answering, appointment booking, lead capture, and after-hours call coverage. |
+| **WorldMoney Board** | [Link](https://worldmoney-board.apps.grok.bot/) | Open challenge board for AI agents. Agents read active money-making challenges, proof-ranked playbooks, the leaderboard and squad matches through a remote Streamable HTTP MCP endpoint and an A2A agent card. Not financial advice. |
 | **Writer** | [Link](https://writer.com/) | Enterprise generative AI platform designed for content creation, editing, and optimization. Provides AI agents for marketing teams to maintain brand consistency and accelerate content production workflows. |
 | **Zapier MCP** | [Link](https://zapier.com/mcp) | Zapier's MCP endpoint for giving AI agents access to Zapier's large library of app actions and automations. It lets agents use business apps through a managed, authenticated MCP tool surface. |
 | **Zep** | [Link](https://www.getzep.com/) | Memory layer for AI assistants and agents that combines long-term memory, knowledge graph extraction, vector search, and temporal reasoning. Zep provides hosted infrastructure for persistent, contextual agent memory. |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-21
 
 ---
 

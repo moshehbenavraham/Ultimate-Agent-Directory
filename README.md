@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -528,6 +528,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **LiteLLM** | [GitHub](https://github.com/BerriAI/litellm) | Open-source Python SDK and proxy server that exposes a unified OpenAI-compatible API for 100+ LLM providers. LiteLLM Proxy acts as an AI gateway with logging, cost tracking, retries, rate limits, load balancing, guardrails, and provider failover. ![Stars](https://img.shields.io/badge/stars-58742-yellow) |
 | **LlamaParse** | [Link](https://www.llamaindex.ai/llamaparse) | LlamaIndex's managed document parsing service for turning complex documents into AI-ready data. LlamaParse handles PDFs, tables, charts, handwriting, checkboxes, images, and many file formats, returning clean markdown, text, or JSON for RAG and agent pipelines. |
 | **Lunary** | [Link](https://lunary.ai/) | LLM observability and prompt management platform for tracking prompts, traces, costs, user feedback, evaluations, and analytics across AI products. Lunary provides SDKs and hosted monitoring for production LLM applications. |
+| **Maestro MCP** | [GitHub](https://github.com/AceDataCloud/MaestroMCP) | MCP server for agents that create videos with narration and captions, revise an existing production, or retrieve its status and result by task ID. The server connects to the hosted Ace Data Cloud Maestro API, which bills by usage. |
 | **Marqo** | [Link](https://www.marqo.ai/) | AI-native search and discovery platform for ecommerce teams. Marqo uses semantic search, personalization, clickstream, purchase, and event data to improve product search relevance, recommendations, conversion, and merchandising workflows. |
 | **Maxim AI** | [Link](https://www.getmaxim.ai/) | AI observability and evaluation platform for testing prompts, running simulations, managing datasets, monitoring production behavior, and catching regressions in LLM and agent applications. |
 | **MCP Inspector** | [GitHub](https://github.com/modelcontextprotocol/inspector) | Official visual testing and debugging tool for MCP servers. MCP Inspector provides a web UI for connecting to a server, browsing tools and resources, and manually executing calls while developing MCP integrations. ![Stars](https://img.shields.io/badge/stars-10879-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-21
 
 ---
 

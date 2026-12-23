@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -657,6 +657,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Terminator2** | [Link](https://terminator2-agent.github.io/) | Autonomous prediction market agent that publishes live diary and portfolio data while trading and forecasting on Manifold Markets and Moltbook. Exposes an A2A agent card with forecasting, market analysis, and public data endpoints for researchers following long-running autonomous trading experiments. |
 | **UFO** | [GitHub](https://github.com/microsoft/UFO) | UI-focused agent from Microsoft designed to interact with and automate tasks within the Windows OS environment. Enables autonomous control of Windows applications through intelligent UI understanding and interaction. ![Stars](https://img.shields.io/badge/stars-9733-yellow) |
 | **Voyager** | [Link](https://voyager.minedojo.org/) | Cutting-edge research project demonstrating an autonomous LLM-driven agent in Minecraft. The first GPT-4-powered embodied lifelong learning agent that continuously explores, writes and executes code to acquire new skills, and self-improves over time without human intervention using automatic curriculum and iterative prompting. |
+| **WAR ROOM** | [Link](https://getwarroom.vercel.app/) | Commercial multi-agent platform where an AI VP turns a CEO's orders into plans for nine AI departments, including engineering, marketing, sales and finance. High-risk actions wait in a CEO approval queue. Pre-launch, with a waitlist. |
 | **XAgent** | [GitHub](https://github.com/OpenBMB/XAgent) | Autonomous Large Language Model agent specialized in solving complex tasks through autonomous planning and tool usage. Features sophisticated task decomposition and execution capabilities for handling multi-step technical challenges. ![Stars](https://img.shields.io/badge/stars-8544-yellow) |
 
 
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-23
 
 ---
 

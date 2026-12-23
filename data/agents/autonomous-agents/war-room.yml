@@ -1,0 +1,15 @@
+name: WAR ROOM
+url: https://getwarroom.vercel.app/
+description: Commercial multi-agent platform where an AI VP turns a CEO's orders into
+  plans for nine AI departments, including engineering, marketing, sales and finance.
+  High-risk actions wait in a CEO approval queue. Available now on paid plans.
+category: autonomous-agents
+type: platform
+tags:
+  - autonomous-agent
+  - commercial
+  - multi-agent
+  - orchestration
+pricing: paid
+added_date: '2026-12-23'
+verified: false

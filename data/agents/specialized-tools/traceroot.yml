@@ -1,0 +1,24 @@
+name: traceroot
+url: https://traceroot.ai
+description: Open-source platform that continuously improves AI agents. It traces model
+  calls, tool calls and agent steps, checks traces with LLM-judge detectors, groups repeated
+  failures into signals, and runs evals against datasets. Managed cloud or self-hosted.
+  The core is Apache-2.0; code in ee directories, including parts of signals, uses a separate
+  enterprise license.
+category: specialized-tools
+type: tool
+tags:
+  - observability
+  - tracing
+  - evaluation
+  - monitoring
+github_repo: traceroot-ai/traceroot
+documentation_url: https://traceroot.ai/docs
+pricing: freemium
+platform:
+  - Python
+  - TypeScript
+license: Apache-2.0 (core)
+featured: false
+verified: false
+added_date: '2026-12-18'

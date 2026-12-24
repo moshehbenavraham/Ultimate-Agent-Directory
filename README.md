@@ -584,7 +584,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **ThinkChain** | [Link](https://thinkchain.ai/) | Provides advanced AI agents for data analysis including Discover agents for research, Chain of Thought agents for complex problem-solving, and Analyst agents for real-time financial analysis. Features comprehensive workflow automation from data gathering to insight generation. |
 | **ToolBench** | [GitHub](https://github.com/OpenBMB/ToolBench) | Comprehensive benchmark for evaluating LLM agents on tool usage and API interaction capabilities. Features 16,000+ real-world APIs, standardized evaluation metrics, and test scenarios covering tool selection, parameter filling, and multi-step tool orchestration. ![Stars](https://img.shields.io/badge/stars-5740-yellow) |
 | **Toolhouse** | [Link](https://toolhouse.ai/) | Cloud tool-calling infrastructure for AI agents and LLM apps. Toolhouse provides hosted tools for search, memory, email, browser actions, and code execution through SDKs and integrations with agent frameworks. |
-| **traceroot** | [Link](https://traceroot.ai/) | Open-source platform that continuously improves AI agents. It traces model calls, tool calls and agent steps, checks traces with LLM-judge detectors, groups repeated failures into signals, and runs evals against datasets. Managed cloud or self-hosted. |
+| **traceroot** | [Link](https://traceroot.ai/) | Open-source platform that continuously improves AI agents. It traces model calls, tool calls and agent steps, checks traces with LLM-judge detectors, groups repeated failures into signals, and runs evals against datasets. Managed cloud or self-hosted. The core is Apache-2.0; code in ee directories, including parts of signals, uses a separate enterprise license. |
 | **Trieve** | [GitHub](https://github.com/devflowinc/trieve) | Open-source platform for search, recommendations, RAG, and analytics delivered through APIs. Trieve combines vector search, keyword search, ranking, chunk management, and hosted infrastructure for teams adding retrieval to AI products. ![Stars](https://img.shields.io/badge/stars-2717-yellow) |
 | **Trigger.dev** | [Link](https://trigger.dev/) | Open-source platform for building and running long-running workflows, background jobs, and AI agents in TypeScript and Python. Trigger.dev provides durable execution, retries, queues, observability, and hosted deployment for agentic workloads. ![Stars](https://img.shields.io/badge/stars-16283-yellow) |
 | **TrueFoundry AI Gateway** | [Link](https://www.truefoundry.com/docs/ai-gateway/intro-to-llm-gateway) | Enterprise AI gateway from TrueFoundry that provides a proxy layer between applications, LLM providers, MCP servers, and agents. It offers unified access, observability, governance, access control, routing policies, budget controls, and deployment integration for organization-wide AI usage. |
@@ -982,7 +982,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 - **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-12-18
+- **Last Generated:** 2026-12-24
 
 ---
 

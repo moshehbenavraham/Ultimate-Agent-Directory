@@ -1,0 +1,20 @@
+name: MCPMails Open Directory
+url: https://mcpmails.com/directory
+description: Free, zero-paywall open directory of 450+ MCP servers, Agent Skills
+  (SKILL.md), plugins, and HTTP x402 APIs. Provides machine-readable JSON, RSS,
+  and llms.txt feeds along with 1-click GitHub manifest scanning and optional
+  owner verification badges.
+category: specialized-tools
+type: platform
+tags:
+  - mcp
+  - directory
+  - registry
+  - community
+  - tools
+pricing: free
+github_repo: FlicLabs/awesome-mcp-and-skills
+license: MIT
+added_date: '2026-12-25'
+last_verified: '2026-12-25'
+verified: true

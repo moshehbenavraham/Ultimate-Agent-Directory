@@ -1,0 +1,25 @@
+name: Bump.fm Artist Audio & Rig Tools MCP
+url: https://tools.bump.fm/mcp
+description: >-
+  Remote Streamable HTTP MCP server and 8 modular Agent Skills exposing 36 free
+  deterministic, non-AI tools for independent musicians and audio engineers:
+  audio mastering, EBU R128 LUFS loudness, cover art, stem prep, royalty CSV
+  auditing, mix QC and STFT repair, DJ library conversion, live stage click
+  stems, tuner, MIDI, and guitar rig physics. Free on web; MCP calls require a
+  free Bump.fm Artist Account.
+category: specialized-tools
+type: tool
+tags:
+  - mcp
+  - agent-skills
+  - tools
+  - api
+  - deterministic
+github_repo: BumpIntoPresent/bump-tools-mcp
+documentation_url: https://tools.bump.fm/SKILL.md
+demo_url: https://tools.bump.fm
+license: MIT
+pricing: free
+added_date: '2026-12-25'
+last_verified: '2026-12-25'
+verified: false

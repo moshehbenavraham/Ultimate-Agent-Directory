@@ -1,0 +1,15 @@
+name: Barrion
+url: https://barrion.io/ai-pentesting
+description: Commercial agentic pentesting service for web applications and APIs. AI
+  agents test the running app on demand or on a schedule, and findings are checked
+  against it before they are reported.
+documentation_url: https://barrion.io/facts
+pricing: freemium
+category: autonomous-agents
+type: platform
+tags:
+  - security
+  - security-automation
+  - autonomous-agent
+added_date: '2026-12-26'
+verified: false

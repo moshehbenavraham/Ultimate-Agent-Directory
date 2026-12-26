@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -626,6 +626,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **AutoGPT** | [GitHub](https://github.com/Significant-Gravitas/AutoGPT) | A pioneering open-source autonomous AI agent that can perform complex tasks independently using GPT-4. It can create subtasks, launch new agents, write its own code, and recursively debug and improve itself with minimal human intervention. ![Stars](https://img.shields.io/badge/stars-187346-yellow) |
 | **BabyAGI** | [GitHub](https://github.com/yoheinakajima/babyagi) | A pared-down autonomous AI agent (140 lines of code) that uses OpenAI and vector databases to create, prioritize, and execute tasks. It implements a simple task management loop powered by GPT-4 and Pinecone for memory storage. ![Stars](https://img.shields.io/badge/stars-22351-yellow) |
 | **BabyAGI 2o** | [GitHub](https://github.com/yoheinakajima/babyagi-2o) | The simplest self-building autonomous agent that iteratively builds itself by creating and registering tools as required to complete tasks. It dynamically creates Python functions as tools and can handle complex tasks like web scraping and image analysis. ![Stars](https://img.shields.io/badge/stars-342-yellow) |
+| **Barrion** | [Link](https://barrion.io/ai-pentesting) | Commercial agentic pentesting service for web applications and APIs. AI agents test the running app on demand or on a schedule, and findings are checked against it before they are reported. |
 | **ChatDev** | [GitHub](https://github.com/OpenBMB/ChatDev) | Multi-agent virtual software company framework that uses agents in different roles (CEO, programmer, tester) to autonomously create customized software from natural language ideas. Implements collaborative development processes with specialized agent roles for complete software creation. ![Stars](https://img.shields.io/badge/stars-34299-yellow) |
 | **Cognosys** | [Link](https://www.cognosys.ai/) | An AI-powered productivity copilot that helps users streamline their workflows and manage their time more efficiently. It acts as an autonomous agent for handling complex business and personal tasks. |
 | **Darkmoon** | [GitHub](https://github.com/ASCIT31/Dark-Moon) | Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with a built in MCP host and server. ![Stars](https://img.shields.io/badge/stars-1116-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-26
 
 ---
 

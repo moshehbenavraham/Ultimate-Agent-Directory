@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -713,6 +713,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Steel Browser** | [GitHub](https://github.com/steel-dev/steel-browser) | Open-source browser API and sandbox for AI agents and web automation. Steel Browser provides managed browser sessions, infrastructure primitives, and automation tooling for agent applications. ![Stars](https://img.shields.io/badge/stars-7644-yellow) |
 | **Tarsier** | [GitHub](https://github.com/reworkd/tarsier) | Open-source vision utilities library for multimodal web agents by Reworkd, enabling AI models to interact with and automate web browsers through visual understanding. Tarsier visually tags interactable elements with brackets and IDs for LLM action mapping, includes OCR algorithm for converting screenshots to structured text, and achieves 10-20% performance gains on benchmarks. Used extensively in production for tens of thousands of real web tasks. ![Stars](https://img.shields.io/badge/stars-1765-yellow) |
 | **Tavily** | [Link](https://tavily.com/) | Search and extraction API built for LLM agents and RAG workflows. Tavily provides web search, URL extraction, and crawl endpoints designed to return clean content for agent applications. |
+| **TestMu Embody** | [Link](https://www.testmuai.com/embody/) | Hosted MCP server that leases macOS and Linux VMs, iOS Simulators, Android emulators, and real iPhones and Android phones to AI agents by the minute. Each machine is wiped when its lease ends. |
 | **UI-TARS Desktop** | [GitHub](https://github.com/bytedance/UI-TARS-desktop) | Open-source multimodal AI agent stack for desktop, browser, and mobile GUI automation. UI-TARS Desktop connects vision-language models with agent infrastructure for computer-use workflows. ![Stars](https://img.shields.io/badge/stars-38984-yellow) |
 | **WebVoyager** | [GitHub](https://github.com/MinorJerry/WebVoyager) | Research project for multimodal web agents that navigate real websites using visual understanding. WebVoyager introduced an end-to-end benchmark and reference implementation for web task completion with large multimodal models. ![Stars](https://img.shields.io/badge/stars-1124-yellow) |
 
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-30
 
 ---
 

@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Total Entries](https://img.shields.io/badge/Total%20Entries-776-blue?style=for-the-badge&logo=database&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-October_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Total Entries](https://img.shields.io/badge/Total%20Entries-777-blue?style=for-the-badge&logo=database&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **Version: 0.1.1**
 
@@ -567,6 +567,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | **Reducto** | [Link](https://reducto.ai/) | Document parsing and extraction API for converting complex PDFs, spreadsheets, presentations, and scanned documents into structured output for RAG and LLM workflows. Reducto focuses on layout-aware parsing, tables, figures, OCR, splitting, and extraction. |
 | **Relevance AI** | [Link](https://relevanceai.com/) | Low-code platform for building AI sales agents and teams that automate lead generation, research, and follow-up processes. Features specialized sales prospecting agents with CRM integration and customizable workflow automation. |
 | **Retell AI** | [Link](https://www.retellai.com/) | Voice AI platform for building low-latency phone agents for sales, support, scheduling, and service workflows. Retell provides turn-taking, interruption handling, telephony integrations, testing, analytics, and APIs for production inbound and outbound call automation. |
+| **Rook** | [GitHub](https://github.com/LambdaTest/rook) | Proprietary CLI that generates functional and adversarial tests from an AI agent's code, runs them against the live agent, and statically scans agent settings, MCP definitions, hooks, and skills. Paid, with a 7-day free trial. |
 | **Salescloser AI** | [Link](https://salescloser.ai/) | Autonomous AI agent focused on sales automation, designed to handle sales tasks and customer interactions to close deals. |
 | **Sentry MCP** | [GitHub](https://github.com/getsentry/sentry-mcp) | MCP server for connecting AI agents to Sentry projects, issues, stack traces, releases, and performance data. Sentry MCP lets agents inspect production errors and assist with debugging workflows. ![Stars](https://img.shields.io/badge/stars-852-yellow) |
 | **Sesame CSM** | [GitHub](https://github.com/SesameAILabs/csm) | Open-source Conversational Speech Model from Sesame for generating natural conversational speech from text and audio inputs. The model underpins Sesame's voice companion demos and provides a research-grade speech generation component for voice agent experiments. ![Stars](https://img.shields.io/badge/stars-14730-yellow) |
@@ -979,9 +980,9 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 ## Statistics
 
-- **Total Entries:** 776
+- **Total Entries:** 777
 - **Categories:** 12
-- **Last Generated:** 2026-10-21
+- **Last Generated:** 2026-12-30
 
 ---
 

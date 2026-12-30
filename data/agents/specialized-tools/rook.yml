@@ -1,0 +1,17 @@
+name: Rook
+url: https://github.com/LambdaTest/rook
+description: Proprietary CLI that generates functional and adversarial tests from an AI
+  agent's code, runs them against the live agent, and statically scans agent settings, MCP
+  definitions, hooks, and skills. Paid, with a 7-day free trial.
+github_repo: LambdaTest/rook
+documentation_url: https://www.testmuai.com/support/docs/rook-scan/
+category: specialized-tools
+tags:
+  - evaluation
+  - security
+  - testing
+pricing: paid
+added_date: '2026-12-30'
+last_verified: '2026-12-30'
+verified: false
+type: tool

@@ -1,0 +1,17 @@
+name: TestMu Embody
+url: https://www.testmuai.com/embody/
+description: Hosted MCP server that leases macOS and Linux VMs, iOS Simulators, Android
+  emulators, and real iPhones and Android phones to AI agents by the minute. Each machine
+  is wiped when its lease ends.
+github_repo: LambdaTest/embody
+documentation_url: https://www.testmuai.com/support/docs/embody-overview/
+category: browser-automation
+tags:
+  - computer-use
+  - mcp
+  - sandbox
+pricing: freemium
+added_date: '2026-12-30'
+last_verified: '2026-12-30'
+verified: false
+type: platform
